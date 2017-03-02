@@ -1,7 +1,10 @@
 This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
 
 Prerequisites
------------------
+=============
+
+Basic Installation
+------------------
 - Install [ROS Indigo](http://wiki.ros.org/indigo/Installation)
 - Install [Baxter SDK](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)
 - Install Openni2
@@ -9,7 +12,9 @@ Prerequisites
 sudo apt-get install ros-indigo-openni2-launch
 sudo apt-get install ros-indigo-openni2-camera
 ```
-____
+
+Installation of `cob_people_perception`
+---------------------------------------
 - Install [`cob_people_perception`](https://github.com/ipa-rmb/cob_people_perception) and [`cob_perception_common`](https://github.com/ipa-rmb/cob_perception_common) library:
 ```
 cd ~/catkin_ws/src
@@ -44,8 +49,8 @@ If the link of NiTE2 is not similar to the following:
 
 Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in catkin_ws directory.
 
-____
-
+Installation of OpenCV
+----------------------
 - Install [`cv_bridge`](http://wiki.ros.org/cv_bridge) and [`vision_opencv`](http://wiki.ros.org/vision_opencv) required for the perception part of the project:
 ```
 sudo apt-get install ros-indigo-cv-bridge
@@ -56,11 +61,13 @@ sudo apt-get install ros-indigo-vision-opencv
 sudo pip install imutils
 ```
 
-Clone Project
------------------
+Install the Project
+===================
 Now that you have installed all required libraries you need to clone this project.
 
 Either in `catkin_ws/src` or `ros_ws/src` clone this project:
 ```
 git clone git@github.com:papallas/baxter_cashier.git
 ```
+
+And then in either `catkin_ws/src` or `ros_ws/src` (depending where you have cloned the project) run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
