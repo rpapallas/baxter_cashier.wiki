@@ -1,5 +1,3 @@
-Money Bills
-==============
 This section is about the money bills that are used in the project. Money bills are used between Baxter and the customer to establish a payment. This project works with defined money bills (fake money bills).
 
 <table>
