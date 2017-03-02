@@ -2,7 +2,7 @@ This section describes what you need to install so you can have the project runn
 
 1. Prerequisites
 =============
-The project requires some libraries and software to be installed so that it can execute successfuly. In this section you will find all those libraries that you need to install.
+The project requires some libraries and software to be installed so that it can execute successfully. In this section you will find all those libraries that you need to install.
 
 1.1 Basic Installation
 ------------------
@@ -74,6 +74,9 @@ rosdep install -i --from-paths ar_tools
 
 cd ~/catkin_ws/
 catkin_make
+
+roscd ar_pose/
+rosmake
 ```
 
 2. Install the Project
