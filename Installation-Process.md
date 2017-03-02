@@ -2,6 +2,7 @@ This section describes what you need to install so you can have the project runn
 
 Prerequisites
 =============
+The project requires some libraries and software to be installed so that it can execute successfuly. In this section you will find all those libraries that you need to install.
 
 Basic Installation
 ------------------
@@ -63,11 +64,15 @@ sudo pip install imutils
 
 Install the Project
 ===================
-Now that you have installed all required libraries you need to clone this project.
+Now that you have installed all required libraries you need to install the actual project.
 
+Clone the project
+------------------
 Either in `catkin_ws/src` or `ros_ws/src` clone this project:
 ```
 git clone git@github.com:papallas/baxter_cashier.git
 ```
 
-And then in either `catkin_ws/src` or `ros_ws/src` (depending where you have cloned the project) run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
+Building the project
+--------------------
+Either `catkin_ws/src` or `ros_ws/src` (depending where you have cloned the project) run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
