@@ -1,0 +1,69 @@
+3. Installation
+===============
+
+This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
+
+3.1 Prerequisites
+-----------------
+- Install [ROS Indigo](http://wiki.ros.org/indigo/Installation)
+- Install [Baxter SDK](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)
+- Install Openni2
+```
+sudo apt-get install ros-indigo-openni2-launch
+sudo apt-get install ros-indigo-openni2-camera
+```
+____
+- Install [`cob_people_perception`](https://github.com/ipa-rmb/cob_people_perception) and [`cob_perception_common`](https://github.com/ipa-rmb/cob_perception_common) library:
+```
+cd ~/catkin_ws/src
+
+git clone git@github.com:ipa-rmb/cob_people_perception.git
+cd cob_people_perception
+rosdep install -r --from-paths .
+
+cd ~/catkin_ws/src
+
+git clone git@github.com:ipa-rmb/cob_perception_common.git
+cd cob_perception_common
+rosdep install -r --from-paths .
+
+cd ~/catkin_ws
+catkin_make
+```
+
+**Important `cob_people_perception` modification**  
+`cob_people_perception` project provides a pacakage called `cob_openni2_tracker` which as the name implies, allows us to have a skeleton tracker. However, if we need to get `tf`s broadcasted we need to make an alteration to the `.yaml` file of the pacakge.
+
+Edit the file `cob_people_perception/cob_openni2_tracker/launch/body_tracker_params.yaml` and find the line with the parameter named `drawFrames`. This parameter will be set to false by default but we need to set it to true. So go ahead and change it to `true`. This will allow the `cob_openni2_tracker` to publish the body parts as `tf`s.
+
+**Error when running cob_openni2_tracker**   
+If you get the error `Get data for NiTE failed` then something is wrong with the NiTE2.
+
+To resolve do the following:  
+`ls -all ~/.ros/`
+
+If the link of NiTE2 is not similar to the following:    
+`NiTE2 -> /home/your_username/catkin_ws/src/cob_people_perception/libnite2/common/lib/NiTE2/`
+
+Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in catkin_ws directory.
+
+____
+
+- Install [`cv_bridge`](http://wiki.ros.org/cv_bridge) and [`vision_opencv`](http://wiki.ros.org/vision_opencv) required for the perception part of the project:
+```
+sudo apt-get install ros-indigo-cv-bridge
+sudo apt-get install ros-indigo-vision-opencv
+```
+- Install `imutils`
+```
+sudo pip install imutils
+```
+
+3.2 Clone Project
+-----------------
+Now that you have installed all required libraries you need to clone this project.
+
+Either in `catkin_ws/src` or `ros_ws/src` clone this project:
+```
+git clone git@github.com:papallas/baxter_cashier.git
+```
