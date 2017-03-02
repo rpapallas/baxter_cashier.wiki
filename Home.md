@@ -1,1 +1,10 @@
-Welcome to the baxter_cashier wiki!
+Welcome to the Baxter Cashier project.
+
+In this wiki you can find everything required to have the project running on Baxter.
+
+1. [[Installation Process]]  
+In this page you will find all the required libraries to install as well as any project specific configuration you need to make. Is definitely the first place to start.
+2. [[Money Banknotes]]  
+In this page you will find some information about the money banknotes created for this project, how you can edit the templates and how you can print some for the demo.
+3. [[Running the Project]]  
+In this page you will find the process of running the project demo.
