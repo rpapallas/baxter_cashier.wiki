@@ -1,10 +1,10 @@
 This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
 
-Prerequisites
+1. Prerequisites
 =============
 The project requires some libraries and software to be installed so that it can execute successfuly. In this section you will find all those libraries that you need to install.
 
-Basic Installation
+1.1 Basic Installation
 ------------------
 - Install [ROS Indigo](http://wiki.ros.org/indigo/Installation)
 - Install [Baxter SDK](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)
@@ -14,7 +14,7 @@ sudo apt-get install ros-indigo-openni2-launch
 sudo apt-get install ros-indigo-openni2-camera
 ```
 
-Installation of `cob_people_perception`
+1.2 Installation of `cob_people_perception`
 ---------------------------------------
 - Install [`cob_people_perception`](https://github.com/ipa-rmb/cob_people_perception) and [`cob_perception_common`](https://github.com/ipa-rmb/cob_perception_common) library:
 ```
@@ -50,8 +50,8 @@ If the link of NiTE2 is not similar to the following:
 
 Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in catkin_ws directory.
 
-Installation of OpenCV
-----------------------
+1.3 Installation of OpenCV
+--------------------------
 - Install [`cv_bridge`](http://wiki.ros.org/cv_bridge) and [`vision_opencv`](http://wiki.ros.org/vision_opencv) required for the perception part of the project:
 ```
 sudo apt-get install ros-indigo-cv-bridge
@@ -62,7 +62,7 @@ sudo apt-get install ros-indigo-vision-opencv
 sudo pip install imutils
 ```
 
-ar_toools Installation
+1.4 ar_toools Installation
 ----------------------
 [Library](https://github.com/ar-tools/ar_tools)
 [Wiki Installation](http://wiki.ros.org/ar_tools)
@@ -76,17 +76,17 @@ cd ~/catkin_ws/
 catkin_make
 ```
 
-Install the Project
+2. Install the Project
 ===================
 Now that you have installed all required libraries you need to install the actual project.
 
-Clone the project
-------------------
+2.1 Clone the project
+---------------------
 Either in `catkin_ws/src` or `ros_ws/src` clone this project:
 ```
 git clone git@github.com:papallas/baxter_cashier.git
 ```
 
-Building the project
---------------------
+2.2 Building the project
+------------------------
 Either `catkin_ws/src` or `ros_ws/src` (depending where you have cloned the project) run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
