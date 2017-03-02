@@ -1,9 +1,6 @@
-3. Installation
-===============
-
 This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
 
-3.1 Prerequisites
+Prerequisites
 -----------------
 - Install [ROS Indigo](http://wiki.ros.org/indigo/Installation)
 - Install [Baxter SDK](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)
@@ -59,7 +56,7 @@ sudo apt-get install ros-indigo-vision-opencv
 sudo pip install imutils
 ```
 
-3.2 Clone Project
+Clone Project
 -----------------
 Now that you have installed all required libraries you need to clone this project.
 
