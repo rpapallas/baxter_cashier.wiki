@@ -62,23 +62,6 @@ sudo apt-get install ros-indigo-vision-opencv
 sudo pip install imutils
 ```
 
-1.4 ar_toools Installation
-----------------------
-[Library](https://github.com/ar-tools/ar_tools)
-[Wiki Installation](http://wiki.ros.org/ar_tools)
-
-```
-cd ~/catkin_ws/src/
-git clone git@github.com:ar-tools/ar_tools.git
-rosdep install -i --from-paths ar_tools
-
-cd ~/catkin_ws/
-catkin_make
-
-roscd ar_pose/
-rosmake
-```
-
 2. Install the Project
 ===================
 Now that you have installed all required libraries you need to install the actual project.
