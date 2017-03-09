@@ -3,10 +3,10 @@ This section is about the money bills that are used in the project. Money bills 
 <table>
  <tr>
    <td>
-    <img src="https://cloud.githubusercontent.com/assets/6514550/23165412/e91d7e84-f833-11e6-8ffa-8bc387f479c5.png" alt="Five Bill" width="200">
+    <img src="https://github.com/papallas/baxter_cashier/blob/camera-robot-calibration/documents/Money%20Bills/Bills%20(PNG)/five_bill.png" alt="Five Bill" width="200">
    </td>
    <td>
-    <img src="https://cloud.githubusercontent.com/assets/6514550/23165411/e9199c1a-f833-11e6-9d5e-c13342916926.png" alt="One Bill" width="200">
+    <img src="https://github.com/papallas/baxter_cashier/blob/camera-robot-calibration/documents/Money%20Bills/Bills%20(PNG)/one_bill.png" alt="One Bill" width="200">
    </td>
  </tr>
 </table>
