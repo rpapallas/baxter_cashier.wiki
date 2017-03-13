@@ -1,16 +1,18 @@
 Running the project
---------------------
+===================
 To run the project requires multiple services and external nodes to be running. Here you will find exactly what services and nodes you need to run. Please node that the order is important.
 
 Prerequisites
-=============
+-------------
 * You are on a computer that is connected physically with Baxter Robot.
 * You have ASUS Xtion Pro Live camera connected to a USB2 port on this computer and mounted on a tripod looking to the customers and at least one of the Baxter's hand.
 
+How to run
+-----------
 **Starting the terminals required**  
-Start three terminal windows or tabs. For each terminal window, navigate to `~/ros_ws` and run `. baxter.sh` to enter to Baxter's environment. Verify the success of this step by inspecting the terminal username and should now have `[baxter - http://xx.x.x.xxx]` or something similar.
+Start four terminal windows or tabs. For each terminal window, navigate to `~/ros_ws` and run `. baxter.sh` to enter to Baxter's environment. Verify the success of this step by inspecting the terminal username and should now have `[baxter - http://xx.x.x.xxx]` or something similar.
 
-Now for each bullet point below, run the command in one of the three terminals you have launched already.
+Now for each bullet point below, run the command in one of the four terminals you have launched already.
 
 1. `roslaunch baxter_cashier_perception camera_driver.launch` 
 This will launch the camera's driver in ROS.
@@ -27,7 +29,7 @@ Now that you have four terminals running all the above you are a step to almost 
 **Align camera with robot**  
 As already mentioned, you need to tune the position of the camera to be relative to Baxter's position so that Baxter can get relative transform from the camera to itself. This is straightforward.
 
-As a result of running the above four launch files, you should have a window open that looks like this:
+As a result of running the above four launch files, you should have a window open that looks like this:  
 ![Camera Calibrator](https://cloud.githubusercontent.com/assets/6514550/23853509/df049c32-07e4-11e7-8606-1d8baddb8c22.png)
 
 If you tune the sliders of this window, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
@@ -39,6 +41,10 @@ Another suggestion is to manually move one of the Baxter's hands to touch the ta
 ![Adjusting the PointCloud to Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853839/5c6f3ba4-07e6-11e7-9e9e-c18c01700499.png)
 
 As you can see from the above picture, the PointCloud is almost above the Robot's Model hand. PointCloud reveals Baxter's two hand. Placing Baxter's one hand on the table, makes easier to align the `z` axis since we know that Baxter's hand should "touch" the table.
+
+Optional tasks (not part of the demo)
+=====================================
+Here are some useful run tasks you may want to run if you are debugging. Is not part of the demo above and you don't need them if you just want to run the demo.
 
 (Optional) Run just the Skeleton Tracker
 --------------------------------------------
