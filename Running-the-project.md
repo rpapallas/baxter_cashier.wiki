@@ -32,7 +32,7 @@ As already mentioned, you need to tune the position of the camera to be relative
 As a result of running the above four launch files, you should have a window open that looks like this:  
 ![Camera Calibrator](https://cloud.githubusercontent.com/assets/6514550/23853509/df049c32-07e4-11e7-8606-1d8baddb8c22.png)
 
-**PRO TIP:** Sliders are tricky! You may not get acurracy by dragging the slider point back and forward. But here is the Pro Tip. If you don't "drag" the point but instead you do "mouse click" on the left of the point, you just to a decrement by 1 (i.e accuracy) and if you do "mouse click" on the right of the point, you get increment by 1. 
+> **PRO TIP:** Sliders are tricky! You may not get acurracy by dragging the slider point back and forward. But here is the Pro Tip. If you don't "drag" the point but instead you do "mouse click" on the left of the point, you just to a decrement by 1 (i.e accuracy) and if you do "mouse click" on the right of the point, you get increment by 1. Mouse click on the slider line **not** on the slider point.
 
 If you tune the sliders of this window, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
 
