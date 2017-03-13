@@ -44,7 +44,7 @@ Another suggestion is to manually move one of the Baxter's hands to touch the ta
 
 As you can see from the above picture, the PointCloud is almost above the Robot's Model hand. PointCloud reveals Baxter's two hand. Placing Baxter's one hand on the table, makes easier to align the `z` axis since we know that Baxter's hand should "touch" the table.
 
-Make the changes as you wish to align the camera with the robot, saving of your changes is done every time you do a change to a slider. So you have a "auto-save" mecahnism behind, and you don't have to worry about saving or writing down the configuration! You will be able to reload the exact configuration from file you have just done in the future.
+> **PRO TIP:** Make the changes as you wish to align the camera with the robot, saving of your changes is done every time you do a change to a slider. So you have a "auto-save" mecahnism behind, and you don't have to worry about saving or writing down the configuration! You will be able to reload the exact configuration from file you have just done in the future. The only error you will get is the position of the camera's tripod, if you manage to have this fixed as well and not changing then loading your previous configuration from file will require no extra effort from your side!
 
 Optional tasks (not part of the demo)
 =====================================
