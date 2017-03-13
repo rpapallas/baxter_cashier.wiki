@@ -1,5 +1,3 @@
-Running the project
-===================
 To run the project requires multiple services and external nodes to be running. Here you will find exactly what services and nodes you need to run. Please node that the order is important.
 
 Prerequisites
