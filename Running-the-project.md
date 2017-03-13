@@ -33,7 +33,12 @@ As a result of running the above four launch files, you should have a window ope
 If you tune the sliders of this window, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
 
 Another suggestion is to manually move one of the Baxter's hands to touch the table so you have a sense of the height when adjusting the position.
- 
+
+![Point Cloud and Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853838/5c5e1d2e-07e6-11e7-81a0-ad50e3de8323.png)
+
+![Adjusting the PointCloud to Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853839/5c6f3ba4-07e6-11e7-9e9e-c18c01700499.png)
+
+As you can see from the above picture, the PointCloud is almost above the Robot's Model hand. PointCloud reveals Baxter's two hand. Placing Baxter's one hand on the table, makes easier to align the `z` axis since we know that Baxter's hand should "touch" the table.
 
 (Optional) Run just the Skeleton Tracker
 --------------------------------------------
