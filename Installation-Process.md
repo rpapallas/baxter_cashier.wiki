@@ -1,5 +1,7 @@
 This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
 
+**Note:** This project assumes you are using ROS Indigo and Ubuntu 14.04 LTS.
+
 1 Prerequisites
 ================
 
