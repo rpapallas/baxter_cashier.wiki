@@ -67,8 +67,9 @@ sudo pip install imutils
 
 1.4 "MoveIt!" Installation
 ---------------------------------------
-- Follow the official guide by Rethink Robotics to install MoveIt! The page is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites).
+Follow the official guide by Rethink Robotics to install MoveIt! The page is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites).
 
+You just need to clone `moveit_robots` to your `ros_ws` directory and install the `ros-indigo-moveit-full`. All the instructions on how to install and having Moveit! running on Baxter is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites)
 
 1.5 ar_track_alvar Installation
 ---------------------------------------
