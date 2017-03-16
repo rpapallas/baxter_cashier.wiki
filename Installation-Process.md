@@ -51,7 +51,7 @@ To resolve do the following:
 If the link of NiTE2 is not similar to the following:    
 `NiTE2 -> /home/your_username/ros_ws/src/cob_people_perception/libnite2/common/lib/NiTE2/`
 
-Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in catkin_ws directory.
+Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in ros_ws directory.
 
 1.3 Installation of OpenCV
 --------------------------
@@ -85,11 +85,11 @@ Now that you have installed all required libraries you need to install the actua
 
 2.1 Clone the project
 ---------------------
-Either in `catkin_ws/src` or `ros_ws/src` clone this project:
+In `ros_ws/src` clone this project:
 ```
 git clone git@github.com:papallas/baxter_cashier.git
 ```
 
 2.2 Building the project
 ------------------------
-Either `catkin_ws/src` or `ros_ws/src` (depending where you have cloned the project) run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
+In `ros_ws` run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
