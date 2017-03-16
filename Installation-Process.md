@@ -67,6 +67,14 @@ sudo pip install imutils
 ---------------------------------------
 - Follow the official guide by Rethink Robotics to install MoveIt! The page is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites).
 
+
+1.5 `ar_track_alvar` Installation
+---------------------------------------
+Based on this [page](http://wiki.ros.org/ar_track_alvar), install the `ar_track_alvar` library:
+```
+sudo apt-get install ros-indigo-ar-track-alvar
+```
+
 2 Install the Project
 =======================
 
