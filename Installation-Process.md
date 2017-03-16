@@ -62,6 +62,10 @@ sudo apt-get install ros-indigo-vision-opencv
 sudo pip install imutils
 ```
 
+1.4 "MoveIt!" Installation
+---------------------------------------
+- Follow the official guide by Rethink Robotics to install MoveIt! The page is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites).
+
 2. Install the Project
 ===================
 Now that you have installed all required libraries you need to install the actual project.
