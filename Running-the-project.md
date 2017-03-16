@@ -8,18 +8,20 @@ Prerequisites
 How to run
 -----------
 **Starting the terminals required**  
-Start four terminal windows or tabs. For each terminal window, navigate to `~/ros_ws` and run `. baxter.sh` to enter to Baxter's environment. Verify the success of this step by inspecting the terminal username and should now have `[baxter - http://xx.x.x.xxx]` or something similar.
+Start five terminal windows or tabs. For each terminal window, navigate to `~/ros_ws` and run `. baxter.sh` to enter to Baxter's environment. Verify the success of this step by inspecting the terminal username and should now have `[baxter - http://xx.x.x.xxx]` or something similar.
 
-Now for each bullet point below, run the command in one of the four terminals you have launched already.
+Now for each bullet point below, run the command in one of the five terminals you have launched already.
 
 1. `roslaunch baxter_cashier_perception camera_driver.launch`  
 This will launch the camera's driver in ROS.
 2. `roslaunch baxter_cashier_perception body_tracker.launch`  
 This will launch the project's service that tracks the skeleton of customers and respond to requests for the pose of the user in scene.
-3. `rosrun baxter_cashier_perception camera_calibration.py -l`  
+3. `roslaunch baxter_cashier_manipulation moveit.launch`  
+This is to launch the joint trajectory action server as well as to load Rviz with MoveIt plugin and PointCloud2 added to it. 
+4. `rosrun baxter_cashier_perception camera_calibration.py -l`  
 This will run the camera calibrator note that will pop up a window for you to align the position of the camera relative to the robot. Don't worry about this for now, just run it.   
 **Note: ** the `-l` stands for "loading from file" and is for loading settings/configuration from a file you have already saved if this is your first time running the script you can run the script without the `-l` flag. You will be prompt to enter a file name though to save this new session's configuration. Give a nice name that describes an environment you wish to identify next time (e.g "Robotics Lab" or "Long Room") this will make easier for you to load configuration in the future and you should not have to do all the hard work again and again.
-4. `roslaunch baxter_cashier_manipulation cashier.launch`
+5. `roslaunch baxter_cashier_manipulation cashier.launch`
 This will launch rviz and will run the basic script to start the demo on Baxter. Rviz starts for you preloaded with PointCloud2 and default fixed frame so that you can align the camera with the Baxter position. (More information see below)
 
 Now that you have four terminals running all the above you are a step to almost done. You need a further configuration and Baxter is ready to accept new clients.
