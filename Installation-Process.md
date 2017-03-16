@@ -21,19 +21,19 @@ sudo apt-get install ros-indigo-openni2-camera
 ---------------------------------------
 - Install [`cob_people_perception`](https://github.com/ipa-rmb/cob_people_perception) and [`cob_perception_common`](https://github.com/ipa-rmb/cob_perception_common) library:
 ```
-cd ~/catkin_ws/src
+cd ~/ros_ws/src
 
 git clone git@github.com:ipa-rmb/cob_people_perception.git
 cd cob_people_perception
 rosdep install -r --from-paths .
 
-cd ~/catkin_ws/src
+cd ~/ros_ws/src
 
 git clone git@github.com:ipa-rmb/cob_perception_common.git
 cd cob_perception_common
 rosdep install -r --from-paths .
 
-cd ~/catkin_ws
+cd ~/ros_ws
 catkin_make
 ```
 
@@ -49,7 +49,7 @@ To resolve do the following:
 `ls -all ~/.ros/`
 
 If the link of NiTE2 is not similar to the following:    
-`NiTE2 -> /home/your_username/catkin_ws/src/cob_people_perception/libnite2/common/lib/NiTE2/`
+`NiTE2 -> /home/your_username/ros_ws/src/cob_people_perception/libnite2/common/lib/NiTE2/`
 
 Then delete this file by running `rm -r ~/.ros/NiTE2` and rerun `catkin_make` in catkin_ws directory.
 
