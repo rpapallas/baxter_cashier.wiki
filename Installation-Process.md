@@ -1,7 +1,8 @@
 This section describes what you need to install so you can have the project running on Baxter or the Gazebo simulator.
 
 1. Prerequisites
-=============
+================
+
 The project requires some libraries and software to be installed so that it can execute successfully. In this section you will find all those libraries that you need to install.
 
 1.1 Basic Installation
@@ -67,7 +68,8 @@ sudo pip install imutils
 - Follow the official guide by Rethink Robotics to install MoveIt! The page is available [here](http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial#Installation.2FPrerequisites).
 
 2. Install the Project
-===================
+=======================
+
 Now that you have installed all required libraries you need to install the actual project.
 
 2.1 Clone the project
