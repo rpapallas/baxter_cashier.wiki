@@ -6,6 +6,7 @@ Image calibration is a very important step of the project. The problem we are tr
 Here I would like to acknowledge [Muhannad](https://github.com/OMARI1988) from University of Leeds. The core idea behind this solution was introduced by Muhannad, I forked his solution and I have changed it to meet the requirements of the project, added an auto-save and load from file functionality and converted the code into a class.
 
 If you run `rosrun baxter_cashier_perception camera_calibrator` you will see the following window:
+
 ![Camera Calibrator](https://cloud.githubusercontent.com/assets/6514550/23853509/df049c32-07e4-11e7-8606-1d8baddb8c22.png)
 
 Having RVIZ running will also be helpful. You need to change the fix frame from the RVIZ window to `base` if not already set and add a PointCloud2 that has its topic set to `camera_depth_optical_frame`.
