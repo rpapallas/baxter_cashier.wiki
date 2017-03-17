@@ -1,20 +1,20 @@
 Image calibration is a very important step of the project. The problem we are trying to solve here is the following:
 
 > Baxter and the RGB-D camera are not close to each other, this because RGB-D camera needs to be placed away from Baxter to have full view of the human so it can do the skeleton tracking. Since Baxter has a table in front of him, we can't place the camera or mount the camera on Baxter. Therefore the camera will be mounted on a tripod and placed somewhere so that it can have full view of the scene.
+> The Skeleton Tracker however, will publish tf from the positioning of the camera, and hence Baxter will not be able to use those poses to do the manipulation since there will not be relative to Baxter position. With this tool developed, we are trying to align or if you wish calibrate the two.
 
-> The Skeleton Tracker however will publish tf from the positioning of the camera, and hence Baxter will not be able to use those poses to do the manipulation, since there will not be relative to Baxter position. With this tool developed, we are trying to align or if you wish calibrate the two.
+Here I would like to acknowledge [Muhannad](https://github.com/OMARI1988) from University of Leeds. The core idea behind this solution was introduced by Muhannad, I forked his solution and I have changed it to meet the requirements of the project, added an auto-save and load from file functionality and converted the code into a class.
 
-**Align camera with robot**  
-As already mentioned, you need to tune the position of the camera to be relative to Baxter's position so that Baxter can get relative transform from the camera to itself. This is straightforward.
-
-As a result of running the above four launch files, you should have a window open that looks like this:  
+If you run `rosrun baxter_cashier_perception camera_calibrator` you will see the following window:
 ![Camera Calibrator](https://cloud.githubusercontent.com/assets/6514550/23853509/df049c32-07e4-11e7-8606-1d8baddb8c22.png)
+
+Having RVIZ running will also be helpful. You need to change the fix frame from the RVIZ window to `base` if not already set and add a PointCloud2 that has its topic set to `camera_depth_optical_frame`.
 
 > **PRO TIP:** Sliders are tricky! You may not get acurracy by dragging the slider point back and forward. But here is the Pro Tip. If you don't "drag" the point but instead you do "mouse click" on the left of the point, you just to a decrement by 1 (i.e accuracy) and if you do "mouse click" on the right of the point, you get increment by 1. Mouse click on the slider line **not** on the slider point.
 
-If you tune the sliders of this window, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
+If you tune the sliders of this window now, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
 
-Another suggestion is to manually move one of the Baxter's hands to touch the table so you have a sense of the height when adjusting the position.
+Another suggestion is to manually move one of the Baxter's hands to touch the table so you have a sense of the height of the table when adjusting the position.
 
 ![Point Cloud and Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853838/5c5e1d2e-07e6-11e7-81a0-ad50e3de8323.png)
 
