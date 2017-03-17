@@ -26,6 +26,7 @@ This will launch rviz and will run the basic script to start the demo on Baxter.
 
 Now that you have four terminals running all the above you are a step to almost done. You need a further configuration and Baxter is ready to accept new clients.
 
+**Camera Calibration:**  
 You need to align the camera with the robot now. This will allow Baxter to get relative tf poses of the human skeleton from the RGB-D camera. The camera may be placed far away from Baxter, and hence we have to align these two to allow Baxter getting relative poses from the camera. Instructions on how to do this, are available [[here|Camera Calibration]]
 
 Optional tasks (not part of the demo)
