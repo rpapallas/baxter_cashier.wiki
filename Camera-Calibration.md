@@ -1,3 +1,9 @@
+Image calibration is a very important step of the project. The problem we are trying to solve here is the following:
+
+> Baxter and the RGB-D camera are not close to each other, this because RGB-D camera needs to be placed away from Baxter to have full view of the human so it can do the skeleton tracking. Since Baxter has a table in front of him, we can't place the camera or mount the camera on Baxter. Therefore the camera will be mounted on a tripod and placed somewhere so that it can have full view of the scene.
+
+> The Skeleton Tracker however will publish tf from the positioning of the camera, and hence Baxter will not be able to use those poses to do the manipulation, since there will not be relative to Baxter position. With this tool developed, we are trying to align or if you wish calibrate the two.
+
 **Align camera with robot**  
 As already mentioned, you need to tune the position of the camera to be relative to Baxter's position so that Baxter can get relative transform from the camera to itself. This is straightforward.
 
