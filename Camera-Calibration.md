@@ -23,4 +23,14 @@ Another suggestion is to manually move one of the Baxter's hands to touch the ta
 
 As you can see from the above picture, the PointCloud is almost above the Robot's Model hand. PointCloud reveals Baxter's two hand. Placing Baxter's one hand on the table, makes easier to align the `z` axis since we know that Baxter's hand should "touch" the table.
 
-> **PRO TIP:** Make the changes as you wish to align the camera with the robot, saving of your changes is done every time you do a change to a slider. So you have a "auto-save" mecahnism behind, and you don't have to worry about saving or writing down the configuration! You will be able to reload the exact configuration from file you have just done in the future. The only error you will get is the position of the camera's tripod, if you manage to have this fixed as well and not changing then loading your previous configuration from file will require no extra effort from your side!
+> **PRO TIP:** Make the changes as you wish to align the camera with the robot, saving of your changes is done every time you do a change to a slider. So you have a "auto-save" mechanism behind, and you don't have to worry about saving or writing down the configuration! You will be able to reload the exact configuration from file you have just done in the future. The only error you will get is the position of the camera's tripod, if you manage to have this fixed as well and not changing then loading your previous configuration from file will require no extra effort from your side!
+
+Now, what happens is that this script will publish a tf that links the tf published by the camera to Baxter's base. Hence asking for tf from Baxter's base will give you the pose of the camera but relative to Baxter's base which is the goal target.
+
+The skeleton tracker I use in this project, is called `cob_openni2_tracker`, and the tf structure looks like this:  
+Parent: `/camera_depth_optical_frame`  
+Childs: `/cob_body_tracker/user_1/left_hand`  
+
+Therefore now with this script we can also have:  
+Parent: `/base`  
+Childs: `/cob_body_tracker/user_1/left_hand`  
