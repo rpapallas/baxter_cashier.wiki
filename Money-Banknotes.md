@@ -1,4 +1,4 @@
-This section is about the money bills that are used in the project. Banknotes are used between Baxter and the customer to establish a payment. This project works with defined banknotes (fake banknotes).
+This section is about the banknotes that are used in the project. Banknotes are used between Baxter and the customer to establish a payment. This project works with defined banknotes (fake banknotes).
 
 <table>
  <tr>
@@ -38,7 +38,7 @@ You need to edit four things:
 3. Edit the `N` text in the middle. Use the number you are representing (1, 5 etc).
 4. Attach the AR code you have generated that represents the number of the banknote to both sides of the banknote. It should be the same AR code twice, one on the left and one on the right. 
 
-Print bills
+Print Banknotes
 ---------------
 You can print bills as images. The images are available under `documents/Money Bills/Bills (PNG)`.When printing A4 paper change the scale to `45%` and then with a scissor cut the banknote.
 
