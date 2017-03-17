@@ -26,25 +26,7 @@ This will launch rviz and will run the basic script to start the demo on Baxter.
 
 Now that you have four terminals running all the above you are a step to almost done. You need a further configuration and Baxter is ready to accept new clients.
 
-**Align camera with robot**  
-As already mentioned, you need to tune the position of the camera to be relative to Baxter's position so that Baxter can get relative transform from the camera to itself. This is straightforward.
-
-As a result of running the above four launch files, you should have a window open that looks like this:  
-![Camera Calibrator](https://cloud.githubusercontent.com/assets/6514550/23853509/df049c32-07e4-11e7-8606-1d8baddb8c22.png)
-
-> **PRO TIP:** Sliders are tricky! You may not get acurracy by dragging the slider point back and forward. But here is the Pro Tip. If you don't "drag" the point but instead you do "mouse click" on the left of the point, you just to a decrement by 1 (i.e accuracy) and if you do "mouse click" on the right of the point, you get increment by 1. Mouse click on the slider line **not** on the slider point.
-
-If you tune the sliders of this window, you should see, Rviz also changing. A good suggestion here is to have Rviz side by side with this camera calibrator window. Now, your goal is to align the Point Cloud image to be exactly above the Robot Model. 
-
-Another suggestion is to manually move one of the Baxter's hands to touch the table so you have a sense of the height when adjusting the position.
-
-![Point Cloud and Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853838/5c5e1d2e-07e6-11e7-81a0-ad50e3de8323.png)
-
-![Adjusting the PointCloud to Robot Model](https://cloud.githubusercontent.com/assets/6514550/23853839/5c6f3ba4-07e6-11e7-9e9e-c18c01700499.png)
-
-As you can see from the above picture, the PointCloud is almost above the Robot's Model hand. PointCloud reveals Baxter's two hand. Placing Baxter's one hand on the table, makes easier to align the `z` axis since we know that Baxter's hand should "touch" the table.
-
-> **PRO TIP:** Make the changes as you wish to align the camera with the robot, saving of your changes is done every time you do a change to a slider. So you have a "auto-save" mecahnism behind, and you don't have to worry about saving or writing down the configuration! You will be able to reload the exact configuration from file you have just done in the future. The only error you will get is the position of the camera's tripod, if you manage to have this fixed as well and not changing then loading your previous configuration from file will require no extra effort from your side!
+You need to align the camera with the robot now. This will allow Baxter to get relative tf poses of the human skeleton from the RGB-D camera. The camera may be placed far away from Baxter, and hence we have to align these two to allow Baxter getting relative poses from the camera. Instructions on how to do this, are available [[here|Camera Calibration]]
 
 Optional tasks (not part of the demo)
 =====================================
