@@ -11,3 +11,5 @@ In this page you will find the process of running the project demo.
 
    3.1 [[Camera Calibration]]  
    Details on how to calibrate camera with Baxter so Baxter can get relative `tf`s from the RGB-D camera using a custom tool built.
+
+Finally, I would also like to [[acknowledge|Acknowledgements]] some individuals and group of people that made this project possible.
