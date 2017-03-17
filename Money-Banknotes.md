@@ -3,10 +3,10 @@ This section is about the banknotes that are used in the project. Banknotes are 
 <table>
  <tr>
    <td>
-    <img src="https://github.com/papallas/baxter_cashier/tree/master/documents/Banknotes/Banknotes%20(PNG)/five_bill.png" alt="Five Bill" width="200">
+    <img src="https://github.com/papallas/baxter_cashier/blob/master/documents/Banknotes/Banknotes%20(PNG)/five_bill.png" alt="Five Bill" width="200">
    </td>
    <td>
-    <img src="https://github.com/papallas/baxter_cashier/tree/master/documents/Banknotes/Banknotes%20(PNG)/one_bill.png" alt="One Bill" width="200">
+    <img src="https://github.com/papallas/baxter_cashier/blob/master/documents/Banknotes/Banknotes%20(PNG)/one_bill.png" alt="One Bill" width="200">
    </td>
  </tr>
 </table>
