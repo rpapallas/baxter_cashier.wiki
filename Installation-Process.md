@@ -92,4 +92,10 @@ git clone git@github.com:papallas/baxter_cashier.git
 
 2.2 Building the project
 ------------------------
-In `ros_ws` run `catkin_make`. This is important step to ensure that the service messages are compiled and prepared for the roslaunch.
+In `ros_ws` run `catkin_make`. This is an important step to ensure that the service messages are compiled and prepared for the roslaunch.
+
+3 Install modified last year project
+====================================
+It is necessary to clone and install last year's project using the forked repository created which includes also the integration code.
+
+To do so, please open the repository by clicking [here](https://github.com/papallas/baxter_shopkeeper) and follow the installation instructions from this repository.
