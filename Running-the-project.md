@@ -24,7 +24,7 @@ This will run the camera calibrator note that will pop up a window for you to al
 5. `roslaunch baxter_cashier_manipulation cashier.launch`
 This will launch rviz and will run the basic script to start the demo on Baxter. Rviz starts for you preloaded with PointCloud2 and default fixed frame so that you can align the camera with the Baxter position. (More information see below)
 
-To run the cashier demo only, use: `rosrun baxter_cashier_manipulation cashier.py` and to run the entire demo including last year's project, ensure that you have cloned the modified version of last year's project from [here](https://github.com/papallas/baxter_shopkeeper) in `~/ros_ws` and then run `roslaunch manipulation shopkeeper_nk.launch`.
+To run the cashier demo only, use: `rosrun baxter_cashier_manipulation cashier.py` and to run the entire demo including last year's project, ensure that you have cloned the modified version of last year's project from [here](https://github.com/papallas/baxter_shopkeeper) in `~/ros_ws` and then run `roslaunch manipulation shopkeeper_nk.launch` (Instructions on how to run this specific shopkeeper demo is included in the forked repository).
 
 Now that you have four terminals running all the above you are a step to almost done. You need a further configuration and Baxter is ready to accept new clients.
 
